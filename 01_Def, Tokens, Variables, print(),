@@ -172,6 +172,7 @@ a = 5
 b = 7.2  
 sum = a + b  
 print('Sum is :', sum)  
+output- 12.2
 
 a = 5  
 b = 7.2  
