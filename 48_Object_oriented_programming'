@@ -1,0 +1,51 @@
+- If you want to devlop applications for single user- Functional Programming(Only one user at a time use)
+- If you want to devlop applicatiobs for multiple users- Object-Oriented-Programming(Multiple user can access at a time)
+ Class   [ Amazon ]
+        /    |    \
+       /     |     \
+   object  object  object    
+   Instace Instance Instance
+   00          00         00
+  / \          / \        / \
+user1         user2      user3
+Explain multiuser(oop)
+-------
+- For example Amazon is a application and we have multiple user example(user1,user2,user3).
+- user1,user2,user3 also connected the amazon application so at a time multiple user can work called object oriented programming.
+- If you devlop this type of application here the peogram technically called Class and each and every person is called instance of that class.
+- And each person information/details is indivisual.
+- Instance
+-----------
+  - Instance means what ever details/information available for that user that details are confidential, Only each person information see individual.
+  so technically thins instance called object.
+  - Instance is nothing but object, and one single class we go any number of instance/object.
+  - Object
+  --------
+  - Object is memory.
+  - Object is nothing but a memory where we an store the person information so this is called object.
+  - Object means allocating memory in that memory all data of person is store and object data ouside person can't access.
+- So technical One application we can go for any number of instance.
+- To devlope this type of appliaction so we need to go for Object-oriented-programming.
+- So object oriented programming- First create a class every class go for multiple objects, So in time of creating object memory is allocated in that 
+  all instance informations are going 
+
+  Syntax
+  ------
+  class classname:
+    variable
+    methods
+
+  class Test:
+    def show():
+      ..........
+  -In oops functions are called method.
+-  Variables are used to store data.
+- Method are used to perform specific operation on variables. 
+- Each method will do one operation only we can create one method we can write the logic but real time it is not correct one method one task only 
+  For example- 
+  -----------
+  W.A.P to read pizzacost, qty, then find bill then print bill.
+  - 3 operation
+    1)Read values-->  def readvalues():
+    2)Find bill-->  def findbill():
+    3)Display bill   def display():
