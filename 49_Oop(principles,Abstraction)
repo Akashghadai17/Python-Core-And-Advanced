@@ -1,0 +1,99 @@
+- Object oriented programming means developing programs by using class and object.
+- Any programming language if follow these 4 principles technically this is called object oriented programming language:
+  1)Abstraction
+  2)Encapsulation
+  3)Inheritance
+  4)Polymorphism
+Q)Oop principle?
+- 1)Abstraction
+  2)Encapsulation
+  3)Inheritance
+  4)Polymorphism
+- Follow this order other wise the answer is not correct.
+- Becouse in real time project first apply abstaction then encapsulation after that inheritance then polymorphism.
+Example
+-------
+- Suppose vishnu create a application he give the permission to a software company name is abc for devloping he's application.
+- The abc company said vishnu don't warry we create your application but abc comapny don't know the requirements and abc comapany say 
+  vishu tell me the requirements and what type of application you want to devlop and vishu say i want a application for institute
+  in instritite some option available like students, trainer, admin teaam, hr team, and store all information then i want data,
+  then they are collect the all th information from the user what type of value you want to add technically its called requirements 
+  gathreing.
+  - Suppose the requirements is:
+      Students
+    ---------
+    - sid
+    - name
+    - gender
+    - course
+    - phno
+    - eid
+    - salary
+    - calsal
+    - leaves
+    - calLeaves
+    - course
+    - fee
+
+    Employees
+    ---------
+    - courseInfo
+    - gst
+    - regno
+    - empInfo
+    - studentInfo
+    - calTax
+    - cmpname
+    - duration
+    - display
+    - dob
+    - ....
+    - ....
+
+    Admin
+    ----
+- But check the students data and employee data like salary not required.
+- what ever the data required for employee collect it and give access to only employee that means data acess according to the 
+  who person is and is the person is not matching then don't give acces just hide them.
+- So what ever data required to the students give only access to student to do that process technically called as Abstaction.
+Abstaction
+----------
+- Abstaction is a process of gathering necessary data and hiding unneccessary data.
+Common Class (Abstraction)
+                            Variables	      Methods
+                            sid	            courseInfo
+                            name	          gst
+                            gender	        regno
+                            course	        empInfo
+                            phno	          studentInfo
+                            eid	            calTax
+                            salary	        cmpname
+                            calsal	        duration
+                            leaves	        display
+                            calLeaves	      dob
+                            course	        ....
+                            fee	            ....
+                                    /      \
+                     abstaction    /         \ abstaction
+                                  /            \
+Student – Variables	    Student – Methods	    Employee – Variables	  Employee – Methods
+    sid	                  courseInfo	          eid	                    calSal
+    name	                StudentInfo	          name	                  display
+    gender	              display	              gender	
+    course		                                  phno	
+    phno		                                    salary	
+    fee		                                      leaves	
+		                                            calLeaves
+- Abstraction is a process of hiding unnecessary data and showing only the necessary data to the user.
+- A class contains variables and methods.
+- Variables are used to store data.
+- Methods are used to perform operations on data.
+- According to requirements, we provide only the necessary variables and methods to the Student or Employee and hide unnecessary details. This is called Data Abstraction.
+Example:
+- Student needs student-related variables and methods.
+- Employee needs employee-related variables and methods.
+- Both get only the required information and operations.
+Remember:
+- Data = Variables
+- Operations = Methods
+- Class = Contains variables and methods.
