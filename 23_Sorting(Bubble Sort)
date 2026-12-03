@@ -81,6 +81,36 @@ Output
 [4, 6, 7, 8, 12]
 Array is [4, 6, 7, 8, 12] and no of swapping 8
 
+EASY
+----
+l=[50,12,6,78,4,96,74]
+a=len(l)
+for i in range(a):
+  swap=0
+  for j in range(0,a-i-1):
+    if l[j]>l[j+1]:
+      l[j],l[j+1]=l[j+1],l[j]
+      swap+=1
+  print(l)
+  print(swap)
+
+output
+------
+[12, 6, 50, 4, 78, 74, 96]
+4
+[6, 12, 4, 50, 74, 78, 96]
+3
+[6, 4, 12, 50, 74, 78, 96]
+1
+[4, 6, 12, 50, 74, 78, 96]
+1
+[4, 6, 12, 50, 74, 78, 96]
+0
+[4, 6, 12, 50, 74, 78, 96]
+0
+[4, 6, 12, 50, 74, 78, 96]
+0
+
 Practical Case Study: Traffic Analysis
 --------------------------------------
 A smart traffic monitoring system is installed across a city to track vehicle speeds using highway
