@@ -35,4 +35,24 @@ Time Complexity:
 O(log n) — Because you eliminate half the data in every step.
 Space Complexity: O(1)
 
-	​
+For loop
+--------
+l=[10,20,34,45,87,97,65]
+t=87
+low=0
+high=len(l)-1
+for i in range(len(l)):
+  if low>high:
+    break
+  mid=(low+high)//2
+  if l[mid]==t:
+    print(mid)
+    break
+  elif l[mid]<t:
+    low=mid+1
+  else:
+    high=mid-1
+    
+Output
+------
+4​
