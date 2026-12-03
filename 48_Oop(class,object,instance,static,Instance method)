@@ -1,0 +1,123 @@
+- If you want to devlop applications for single user- Functional Programming(Only one user at a time use)
+- If you want to devlop applicatiobs for multiple users- Object-Oriented-Programming(Multiple user can access at a time)
+ Class   [ Amazon ]
+        /    |    \
+       /     |     \
+   object  object  object    
+   Instace Instance Instance
+   00          00         00
+  / \          / \        / \
+user1         user2      user3
+Explain multiuser(oop)
+-------
+- For example Amazon is a application and we have multiple user example(user1,user2,user3).
+- user1,user2,user3 also connected the amazon application so at a time multiple user can work called object oriented programming.
+- If you devlop this type of application here the program technically called Class and each and every person is called instance of that class.
+- And each person information/details is indivisual.
+- Instance
+-----------
+  - Instance means what ever details/information available for that user that details are confidential, Only each person information see individual.
+  so technically thins instance called object.
+  - Instance is nothing but object, and one single class we go any number of object.
+  - Object
+  --------
+  - Object is memory.
+  - Object is nothing but a memory where we can store the person information so this is called object.
+  - Object means allocating memory in that memory all data of person is store and object data ouside person can't access.
+- So technical One application we can go for any number of instance.
+- To devlope this type of appliaction so we need to go for Object-oriented-programming.
+- So object oriented programming- means devloping programs by using class and object.
+- Suppose we create a class the class the multiple objects, when create object the memory allocated in that all instance detaila are stored.
+
+  Syntax
+  ------
+  class classname:
+    variable
+    methods
+
+  class Test:
+    def show():
+      ..........
+  -In oops functions are called method.
+-  Variables are used to store data.
+- Method are used to perform specific operation on variables. 
+- Each method will do one operation only we can create one method we can write the logic but real time it is not correct one method one task only 
+  For example- 
+  -----------
+  W.A.P to read pizzacost, qty, then find bill then print bill.
+  - 3 operation
+    1)Read values-->  def readvalues():
+    2)Find bill-->  def findbill():
+    3)Display bill   def display():
+- Same like function but we write inside the class.
+
+- When ever we are working with object oriented programming 2 thing/2 word reapitetly use 
+  1)Instance
+  2)Static
+What is Instance and Static?
+1)Static varibale and instance variable?
+-      Static variable   [123456789] change to [987654321]
+
+                         /     |     \
+                        /      |      \
+                       /       |       \
+Instance variable  sid:101  sid:102  sid:103
+                  sname:AG sname:GD sname:gd
+                  pfee:120 pfee:120 pfee:120
+                           pending:60
+
+- So static variable for everyone can access and instance varible for individual.
+
+2)Static method and instance method?
+- To perform operations in variable required methods.
+- If you want to perfer operation on instance variable use a method called instance method.
+- Function directly we can call but method if you are in outside call iit will posiible if you in inside call some refference required.
+- How to call static method - Bu using classname.
+- Example class test:
+             def xyz():
+          test.xyz - we ca call it
+- How to call instance method?
+  -> Create object
+  -> By using object reference call method
+- SO object oriented programming means if you want to devlop a program for multiple users not single users then its called object oriented programming.
+- Where we are devloping programms with the help of class and objects so here 2 things are important 1)variable 2)methods
+ instance and static if you want individual data go for instance if you want common data go for static.
+
+Instance method
+---------------
+- Instance methods are declared by using self word as a default parameter.
+class Test:
+    def show(self):
+        print("Hy")
+e1=Test()
+e1.show()
+
+- If you want to create object like this create.
+- Because of Test()in e1 what happen one object is created that nothing but one memory is allocated.
+- And it verify its class observe what method have it's show method and the show method is loaded into in memory.
+ means - When ever you send test of memory is allocated for our instance member.
+- In this example show memory loaded so e1 is the reference name so this memory refers to e1 and technically its called object 
+  created and my refernce name is e1.
+- If you want to called the show method - e1.show()
+- So e1= reference name and show() is called object.
+- So in that memory store in our class what ever instance available stat is going to store. If that class have static method then
+  it will create separate memory not in instance object , So instance separate memory and static separate memory
+- When ever called e1.show() e1 verify first show available then go to class execute the show method.
+- If second person come then:
+  e2=Test()
+  e2.show()
+- When 2nd person come one more memory created show is loaded into the object using the e2 reference  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
